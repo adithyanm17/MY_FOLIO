@@ -1,3 +1,5 @@
 # Local document work and preview artifacts
 tmp/
 output/
+
+node_modules/
